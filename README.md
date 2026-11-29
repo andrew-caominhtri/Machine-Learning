@@ -1,20 +1,20 @@
 # Thực hành Học máy ứng dụng
 
-Kho lưu trữ các bài thực hành môn Học máy ứng dụng, Trường Đại học Văn Lang. Nội dung gồm 9 lab, từ hồi quy và phân loại đến phân cụm và mạng nơ-ron. Mỗi bài có tài liệu PDF hướng dẫn, mã nguồn và dữ liệu phù hợp với nội dung thực hành.
+Kho bài thực hành Python gồm chín chủ đề, từ hồi quy tuyến tính đến mạng nơ-ron nhiều lớp. Mỗi bài có tài liệu PDF, một notebook demo, một notebook giải bài tập cuối Lab và dữ liệu đi kèm.
 
 ## Danh sách bài thực hành
 
-| Bài | Chủ đề | Tài liệu | Chạy toàn bộ |
-| --- | --- | --- | --- |
-| 01 | Hồi quy tuyến tính | [PDF](bai01_hoi_quy/Lab01_Hoi_quy_tuyen_tinh.pdf) | [`bai01_run_all.py`](bai01_hoi_quy/scripts/bai01_run_all.py) |
-| 02 | Hồi quy logistic | [PDF](bai02_hoi_quy_logistic/Lab02_Hoi_quy_logistic.pdf) | [`bai02_run_all.py`](bai02_hoi_quy_logistic/scripts/bai02_run_all.py) |
-| 03 | Naive Bayes | [PDF](bai03_naive_bayes/Lab03_Naive_Bayes.pdf) | [`bai03_run_all.py`](bai03_naive_bayes/scripts/bai03_run_all.py) |
-| 04 | K hàng xóm gần nhất (KNN) | [PDF](bai04_k-nearest_neighbors/Lab04_KNN.pdf) | [`bai04_run_all.py`](bai04_k-nearest_neighbors/scripts/bai04_run_all.py) |
-| 05 | Cây quyết định và rừng ngẫu nhiên | [PDF](bai05_decision_tree_and_random_forest/Lab05_CayQuyetDinh_RungNgauNhien.pdf) | [`bai05_run_all.py`](bai05_decision_tree_and_random_forest/scripts/bai05_run_all.py) |
-| 06 | Máy vectơ hỗ trợ (SVM) | [PDF](bai06_SVM/Lab06_SVM.pdf) | [`bai06_run_all.py`](bai06_SVM/scripts/bai06_run_all.py) |
-| 07 | Đánh giá mô hình | [PDF](bai07_model_evaluation/Lab07_DanhGiaMoHinh.pdf) | [`bai07_run_all.py`](bai07_model_evaluation/scripts/bai07_run_all.py) |
-| 08 | Phân cụm K-Means | [PDF](bai08_KMeans/Lab08_KMeans.pdf) | [`bai08_run_all.py`](bai08_KMeans/scripts/bai08_run_all.py) |
-| 09 | Mạng nơ-ron nhiều lớp (MLP) | [PDF](bai09_MLP/Lab09_MLP.pdf) | [`bai09_run_all.py`](bai09_MLP/scripts/bai09_run_all.py) |
+| Bài | Chủ đề | Tài liệu | Demo | Bài tập |
+| --- | --- | --- | --- | --- |
+| 01 | Hồi quy tuyến tính | [PDF](bai01_hoi_quy/Lab01_Hoi_quy_tuyen_tinh.pdf) | [Notebook demo](bai01_hoi_quy/code/bai01_demo.ipynb) | [Notebook bài tập](bai01_hoi_quy/code/bai01_bai_tap.ipynb) |
+| 02 | Hồi quy logistic | [PDF](bai02_hoi_quy_logistic/Lab02_Hoi_quy_logistic.pdf) | [Notebook demo](bai02_hoi_quy_logistic/code/bai02_demo.ipynb) | [Notebook bài tập](bai02_hoi_quy_logistic/code/bai02_bai_tap.ipynb) |
+| 03 | Naive Bayes | [PDF](bai03_naive_bayes/Lab03_Naive_Bayes.pdf) | [Notebook demo](bai03_naive_bayes/code/bai03_demo.ipynb) | [Notebook bài tập](bai03_naive_bayes/code/bai03_bai_tap.ipynb) |
+| 04 | K hàng xóm gần nhất (KNN) | [PDF](bai04_k-nearest_neighbors/Lab04_KNN.pdf) | [Notebook demo](bai04_k-nearest_neighbors/code/bai04_demo.ipynb) | [Notebook bài tập](bai04_k-nearest_neighbors/code/bai04_bai_tap.ipynb) |
+| 05 | Cây quyết định và rừng ngẫu nhiên | [PDF](bai05_decision_tree_and_random_forest/Lab05_CayQuyetDinh_RungNgauNhien.pdf) | [Notebook demo](bai05_decision_tree_and_random_forest/code/bai05_demo.ipynb) | [Notebook bài tập](bai05_decision_tree_and_random_forest/code/bai05_bai_tap.ipynb) |
+| 06 | Máy vectơ hỗ trợ (SVM) | [PDF](bai06_SVM/Lab06_SVM.pdf) | [Notebook demo](bai06_SVM/code/bai06_demo.ipynb) | [Notebook bài tập](bai06_SVM/code/bai06_bai_tap.ipynb) |
+| 07 | Đánh giá mô hình | [PDF](bai07_model_evaluation/Lab07_DanhGiaMoHinh.pdf) | [Notebook demo](bai07_model_evaluation/code/bai07_demo.ipynb) | [Notebook bài tập](bai07_model_evaluation/code/bai07_bai_tap.ipynb) |
+| 08 | Phân cụm K-Means | [PDF](bai08_KMeans/Lab08_KMeans.pdf) | [Notebook demo](bai08_KMeans/code/bai08_demo.ipynb) | [Notebook bài tập](bai08_KMeans/code/bai08_bai_tap.ipynb) |
+| 09 | Mạng nơ-ron nhiều lớp (MLP) | [PDF](bai09_MLP/Lab09_MLP.pdf) | [Notebook demo](bai09_MLP/code/bai09_demo.ipynb) | [Notebook bài tập](bai09_MLP/code/bai09_bai_tap.ipynb) |
 
 ## Nội dung từng Lab
 
@@ -56,17 +56,19 @@ Tự tính lan truyền tiến bằng NumPy và dùng lớp ẩn để giải b�
 
 ## Cài đặt và chạy
 
-Các lệnh dưới đây dùng PowerShell. Ví dụ sử dụng Python 3.11 và chạy toàn bộ bài 6 từ thư mục gốc của repo.
+Trong PowerShell, tạo môi trường Python 3.11 từ thư mục gốc của repo.
 
 ```powershell
 git clone https://github.com/andrew-caominhtri/Machine-Learning.git
 Set-Location Machine-Learning
 py -3.11 -m venv hocmay
-.\hocmay\Scripts\python.exe -m pip install numpy pandas matplotlib scikit-learn pillow
-.\hocmay\Scripts\python.exe .\bai01_hoi_quy\scripts\bai01_run_all.py
+.\hocmay\Scripts\python.exe -m pip install numpy pandas matplotlib scikit-learn ipykernel
 ```
 
-Trong VS Code, chọn `hocmay\Scripts\python.exe` qua **Python: Select Interpreter**, mở file `baiXX_run_all.py` của bài cần chạy, rồi chọn **Run Python File**. Bạn cũng có thể chạy riêng một bước bằng cách mở file tương ứng trong `code/`.
+Trong VS Code, cài tiện ích **Jupyter**, mở notebook trong `code/`, chọn kernel `hocmay`, rồi chọn **Run All** để chạy các ô theo thứ tự. Mỗi notebook có ô đầu để xác định đường dẫn dữ liệu của Lab.
+
+- `baiXX_demo.ipynb` trình bày các bước mẫu theo PDF. Biểu đồ và kết quả hiển thị trực tiếp trong notebook.
+- `baiXX_bai_tap.ipynb` trình bày lời giải cho sáu bài tập cuối PDF. Khi chạy, notebook lưu hình bài tập vào `figures/` và ảnh phần kết quả in ra vào `outputs/`.
 
 ## Cấu trúc thư mục
 
@@ -75,11 +77,11 @@ Machine-Learning/
 ├── bai01_hoi_quy/
 │   ├── Lab01_Hoi_quy_tuyen_tinh.pdf
 │   ├── code/
+│   │   ├── bai01_demo.ipynb
+│   │   └── bai01_bai_tap.ipynb
 │   ├── data/
 │   ├── figures/
-│   ├── outputs/
-│   └── scripts/
-│       └── bai01_run_all.py
+│   └── outputs/
 ├── bai02_hoi_quy_logistic/
 ├── bai03_naive_bayes/
 ├── bai04_k-nearest_neighbors/
@@ -94,13 +96,11 @@ Bài 1 minh họa cách tổ chức bên trong một thư mục Lab.
 
 | Vị trí | Nội dung |
 | --- | --- |
-| `Lab*.pdf` | Hướng dẫn, mã ví dụ và bài tập làm thêm |
-| `code/` | Các file Python theo từng bước trong tài liệu |
+| `Lab*.pdf` | Hướng dẫn demo và đề bài tập cuối Lab |
+| `code/` | Notebook demo và notebook bài tập |
 | `data/` | Các bộ dữ liệu CSV dùng trong bài |
-| `figures/` | Hình minh họa được lưu dưới dạng PNG |
-| `outputs/` | Ảnh kết quả hiển thị trên terminal |
-| `scripts/baiXX_run_all.py` | Chạy lần lượt các bước của bài |
-
+| `figures/` | Hình minh họa do notebook bài tập tạo |
+| `outputs/` | Ảnh kết quả B1.png đến B6.png do notebook bài tập tạo |
 
 ## Người làm bài Lab
 
