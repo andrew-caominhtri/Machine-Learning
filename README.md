@@ -1,6 +1,6 @@
 # Thực hành Học máy ứng dụng
 
-Kho bài thực hành Python gồm chín chủ đề, từ hồi quy tuyến tính đến mạng nơ-ron nhiều lớp. Mỗi bài có tài liệu PDF, một notebook demo, một notebook giải bài tập cuối Lab và dữ liệu đi kèm.
+Kho lưu trữ các bài thực hành môn Học máy ứng dụng, Trường Đại học Văn Lang. Bài thực hành Python gồm 9 chủ đề, từ hồi quy tuyến tính đến mạng nơ-ron nhiều lớp. Mỗi bài có tài liệu PDF, một notebook demo, một notebook giải bài tập cuối Lab và dữ liệu đi kèm.
 
 ## Danh sách bài thực hành
 
